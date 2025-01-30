@@ -13,7 +13,7 @@ There are many more mods than those that can be downloaded directly through the 
 **Automatic installation**
 1. Download the mod
 2. Go to the mods section of the modloader menu
-3. Click on 'Add mods' and select your mod (only .zip and .7z are supported through this method)
+3. Click on 'Add mods' and select your mod (only .zip files are supported through this method)
 
 **Manual installation**
 1. Download and extract the mod

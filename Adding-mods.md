@@ -8,7 +8,7 @@ Mods are a way to personalize your Roblox experience. They are quite limited in 
 
 ## Downloading Mods
 
-There are many more mods than those that can be downloaded directly through the modloader menu. You can find them in places like [GameBanana](https://gamebanana.com/games/2879/), our [Discord server](https://discord.gg/nEjUwdSP9P) or servers for programs that share similar functionality (example: [Bloxstrap](https://github.com/pizzaboxer/bloxstrap), [AppleBlox](https://github.com/OrigamingWasTaken/appleblox)). These mods will most likely be in the form of a .zip archive, here are two different methods that you can use to install them:
+There are many more mods than those that can be downloaded directly through the modloader menu. You can find them in places like [GameBanana](https://gamebanana.com/games/2879/), our [Discord server](https://discord.gg/nEjUwdSP9P) or servers for programs that share similar functionality (example: [Bloxstrap](https://github.com/pizzaboxer/bloxstrap), [Fishstrap](https://github.com/returnrqt/fishstrap), [AppleBlox](https://github.com/OrigamingWasTaken/appleblox)). These mods will most likely be in the form of a .zip archive, here are two different methods that you can use to install them:
 
 **Automatic installation**
 1. Download the mod

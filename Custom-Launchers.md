@@ -29,7 +29,7 @@ Custom launchers allow you to design your own launcher windows.
 
 <h2 id="launcher">launcher.json</h2>
 
-<h3>Basic Format</h3>
+**Basic Format**
 
 ```json
 {

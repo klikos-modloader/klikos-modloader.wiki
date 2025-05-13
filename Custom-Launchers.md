@@ -7,16 +7,6 @@ Custom launchers allow you to design your own launcher windows.
 
 
 
-<h2>Quick Access</h2>
-
-- [setup](#setup)
-- [launcher.json](#launcher)
-- [theme.json](#theme)
-- [Example](#example)
-
-
-
-
 <h2 id="setup">Setup</h2>
 
 - Open file explorer and go to `%LOCALAPPDATA%/Kliko's modloader`

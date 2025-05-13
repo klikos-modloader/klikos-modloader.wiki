@@ -2,7 +2,7 @@
 > Custom launchers are not yet available in Kliko's modloader.
 > the only reason you can see this page is because I don't know how to make it private
 
-Custom launchers allow you to design your own launcher windows.
+Custom launchers allow you to build your own launcher interface using whitelisted [CustomTkinter widgets](https://customtkinter.tomschimansky.com/documentation/).
 
 
 

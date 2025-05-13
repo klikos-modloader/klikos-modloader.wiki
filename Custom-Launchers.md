@@ -1,0 +1,359 @@
+> [!IMPORTANT]
+> Custom launchers are not yet available in Kliko's modloader.
+> the only reason you can see this page is because I don't know how to make it private
+
+Custom launchers allow you to design your own launcher windows.
+
+
+
+
+<h2>Quick Access</h2>
+
+- [setup](#setup)
+- [launcher.json](#launcher)
+- [theme.json](#theme)
+- [Example](#example)
+
+
+
+
+<h2 id="setup">Setup</h2>
+
+- Open file explorer and go to `%LOCALAPPDATA%/Kliko's modloader`
+- Create the `Launchers` directory (if it doesn't exist yet)
+- Inside of the `Launchers` directory, create a new folder. The name of this folder will be the name of your custom launcher
+- Create a new file named `launcher.json`
+
+
+
+
+<h2 id="launcher">launcher.json</h2>
+
+<h3>Basic Format</h3>
+
+```json
+{
+    "version": "1.0.0",
+    "window": {},
+    "widgets": []
+}
+```
+
+
+
+<details>
+<summary><strong>version</strong></summary>
+
+A string value used to determine if your launcher is compatible with the current version of Kliko's modloader
+```json
+"version": "1.0.0"
+```
+</details>
+
+
+<details>
+<summary><strong>window</strong></summary>
+
+(**Optional**) Default window configuration
+```json
+"window": {
+    "title": "{app.name} | Custom Launcher",
+    "icon": "{RESOURCES}/favicon.ico",
+    "size": [500, 300],
+    ...
+}
+```
+
+`title`: (**Optional**) Window title
+> - Default: `Kliko's modloader`
+> - Value must be a string value
+> - `{app.name}` will automatically be replaced with `Kliko's modloader`
+```json
+"title": "{app.name} | Custom Launcher"
+```
+
+<br>
+
+`icon`: (**Optional**) Window icon
+> - Default: The default app icon
+> - Value must be a string value
+> - Filepaths starting with `{RESOURCES}` will point to the launcher's base directory:
+> - `{RESOURCES}/favicon.ico` -> `%LOCALAPPDATA%/Kliko's modloader/Launchers/my_custom_launcher/favicon.ico`
+```json
+"icon": "{RESOURCES}/favicon.ico"
+```
+
+<br>
+
+`size`: (**Optional**) Window size
+> - Default: Scaled to fit content
+> - Value must be a list of 2 integer values
+```json
+"size": [500, 300]
+```
+
+<br>
+
+`resizable`: (**Optional**) Make the window resizable or not
+> - Default: true
+> - Value must be a boolean or a list of 2 boolean values
+```json
+"resizable": false,
+"resizable": [false, true],
+```
+
+<br>
+
+`fullscreen`: (**Optional**) Make the window fullscreen
+> - Default: false
+> - Value must be a boolean value
+```json
+"fullscreen": true
+```
+
+<br>
+
+`appearance_mode`: (**Optional**) Window appearance mode
+> - Default: Loaded from user settings
+> - Value must be one of `light`, `dark`, `system`
+```json
+"appearance_mode": "system",
+```
+
+<br>
+
+`fg_color`: (**Optional**) Window background color
+> - Default: Loaded from theme file
+> - Value must be a string or a list of 2 string values
+> - Value must be a valid hex color
+```json
+"fg_color": "#CC0037",
+"fg_color": ["#F3F3F3", "#202020"]
+```
+
+<br>
+
+`theme`: (**Optional**) Upload a theme file for default widget configuration
+> - Default: CustomTkinter default theme
+> - See [theme.json](#theme) for more information
+> - Value must be a string value
+> - Filepaths starting with `{RESOURCES}` will point to the launcher's base directory:
+> - `{RESOURCES}/theme.json` -> `%LOCALAPPDATA%/Kliko's modloader/Launchers/my_custom_launcher/theme.json`
+```json
+"theme": "{RESOURCES}/theme.json"
+```
+
+<br>
+
+`grid_columnconfigure`: (**Optional**) Configure columns in the GRID geometry manager
+> - Default: not configured
+> - Value must be an object with the right format: `{"index": {"weight": int, "minsize": int, "pad": int, "group": str}}`
+```json
+"grid_columnconfigure": {
+    "0": {"weight": 2},
+    "1": {"weight": 1, "minsize": 260, "uniform": "group"},
+    "1": {"weight": 1, "uniform": "group"}
+}
+```
+
+<br>
+
+`grid_rowconfigure`: (**Optional**) Configure rows in the GRID geometry manager
+> - See `grid_columnconfigure` for more information
+```json
+"grid_rowconfigure": {
+    "1": {"weight": 1}
+}
+```
+</details>
+
+
+<details>
+<summary><strong>widgets</strong></summary>
+WIP
+</details>
+
+
+
+<h2 id="theme">theme.json</h2>
+WIP
+
+
+
+<h2 id="example">Example</h2>
+
+**launcher.json**
+```json
+{
+    "version": "1.0.0",
+
+    "window": {
+        "resizable": false,
+        "grid_columnconfigure": {
+            "0": {"weight": 1}
+        },
+        "grid_rowconfigure": {
+            "1": {"weight": 1}
+        },
+        "theme": "{RESOURCES}/theme.json"
+    },
+
+    "widgets": [
+        {
+            "type": "frame",
+            "kwargs": {
+                "height": 32
+            },
+            "placement_mode": "grid",
+            "placement_kwargs": {
+                "column": 0,
+                "row": 0,
+                "sticky": "nsew",
+                "padx": 8,
+                "pady": 4
+            },
+            "grid_columnconfigure": {
+                "1": {"weight": 1}
+            },
+            "widgets": [
+                {
+                    "type": "channel_label",
+                    "placement_mode": "grid",
+                    "placement_kwargs": {
+                        "column": 0,
+                        "row": 0,
+                        "sticky": "w"
+                    }
+                },
+                {
+                    "type": "version_label",
+                    "placement_mode": "grid",
+                    "placement_kwargs": {
+                        "column": 1,
+                        "row": 0,
+                        "padx": [16, 0]
+                    }
+                },
+                {
+                    "type": "file_version_label",
+                    "placement_mode": "grid",
+                    "placement_kwargs": {
+                        "column": 2,
+                        "row": 0,
+                        "padx": [16, 0],
+                        "sticky": "e"
+                    }
+                }
+            ]
+        },
+        {
+            "type": "frame",
+            "placement_mode": "grid",
+            "placement_kwargs": {
+                "column": 0,
+                "row": 1,
+                "sticky": "nsew",
+                "padx": 32,
+                "pady": [16, 8]
+            },
+            "grid_columnconfigure": {
+                "0": {"weight": 1}
+            },
+            "widgets": [
+                {
+                    "type": "label",
+                    "kwargs": {
+                        "image": {
+                            "light": "{RESOURCES}/logo.png",
+                            "size": 128
+                        }
+                    },
+                    "placement_mode": "grid",
+                    "placement_kwargs": {
+                        "column": 0,
+                        "row": 0
+                    }
+                },
+                {
+                    "type": "status_label",
+                    "placement_mode": "grid",
+                    "placement_kwargs": {
+                        "column": 0,
+                        "row": 1,
+                        "pady": [16, 8],
+                        "sticky": "ew"
+                    }
+                },
+                {
+                    "type": "progress_bar",
+                    "kwargs": {
+                        "width": 456,
+                        "height": 16
+                    },
+                    "placement_mode": "grid",
+                    "placement_kwargs": {
+                        "column": 0,
+                        "row": 2,
+                        "pady": [8, 0],
+                        "sticky": "ew"
+                    },
+                    "action": "cancel"
+                },
+                {
+                    "type": "button",
+                    "placement_mode": "grid",
+                    "placement_kwargs": {
+                        "column": 0,
+                        "row": 3,
+                        "pady": [8, 0]
+                    },
+                    "action": "cancel"
+                }
+            ]
+        }
+    ]
+}
+```
+
+<br>
+
+**theme.json**
+```json
+{
+    "CTk": {
+        "fg_color": ["#F3F3F3", "#202020"]
+    },
+    "CTkFrame": {
+        "corner_radius": 0,
+        "border_width": 0,
+        "fg_color": "transparent",
+        "border_color": ["#000", "#000"]
+    },
+    "CTkButton": {
+        "corner_radius": 4,
+        "border_width": 0,
+        "fg_color": ["#F20041", "#CC0037"],
+        "hover_color": ["#CC0037", "#F20031"],
+        "border_color": ["#000", "#000"],
+        "text_color": ["#1A1A1A", "#FFFFFF"],
+        "text_color_disabled": ["#1A1A1A", "#FFFFFF"]
+    },
+    "CTkLabel": {
+        "corner_radius": 0,
+        "fg_color": "transparent",
+        "text_color": ["#1A1A1A", "#FFFFFF"]
+    },
+    "CTkProgressBar": {
+        "corner_radius": 0,
+        "border_width": 0,
+        "fg_color": ["#E6E6E6", "#353535"],
+        "progress_color": ["#F20041", "#CC0037"],
+        "border_color": ["#000", "#000"]
+    },
+    "CTkFont": {
+        "family": "Segoe UI",
+        "size": 14,
+        "weight": "normal"
+    }
+}
+```

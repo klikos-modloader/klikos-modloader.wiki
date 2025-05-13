@@ -115,6 +115,7 @@ A string value used to determine if your launcher is compatible with the current
 `alpha`: (**Optional**) Add transparency to the window
 > - Default: 1
 > - Value must be a float between 0 (transparent) and 1 (opaque)
+> - Warning: Setting the value to 0 will make the window invisible!
 ```json
 "alpha": 0.5
 ```

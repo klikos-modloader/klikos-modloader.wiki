@@ -301,6 +301,7 @@ WIP
                 },
                 {
                     "type": "button",
+                    "localized_string": "launcher.button.cancel",
                     "placement_mode": "grid",
                     "placement_kwargs": {
                         "column": 0,

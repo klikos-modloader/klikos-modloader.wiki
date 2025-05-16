@@ -217,7 +217,11 @@ WIP
             },
             "widgets": [
                 {
-                    "type": "channel_label",
+                    "type": "file_version_label",
+                    "kwargs": {
+                        "text_color": ["#5C5C5C", "#CCCCCC"],
+                        "font": {"size": 12}
+                    },
                     "placement_mode": "grid",
                     "placement_kwargs": {
                         "column": 0,
@@ -227,20 +231,26 @@ WIP
                 },
                 {
                     "type": "version_label",
+                    "kwargs": {
+                        "text_color": ["#5C5C5C", "#CCCCCC"],
+                        "font": {"size": 12}
+                    },
                     "placement_mode": "grid",
                     "placement_kwargs": {
                         "column": 1,
-                        "row": 0,
-                        "padx": [16, 0]
+                        "row": 0
                     }
                 },
                 {
-                    "type": "file_version_label",
+                    "type": "channel_label",
+                    "kwargs": {
+                        "text_color": ["#5C5C5C", "#CCCCCC"],
+                        "font": {"size": 12}
+                    },
                     "placement_mode": "grid",
                     "placement_kwargs": {
                         "column": 2,
                         "row": 0,
-                        "padx": [16, 0],
                         "sticky": "e"
                     }
                 }
@@ -254,7 +264,7 @@ WIP
                 "row": 1,
                 "sticky": "nsew",
                 "padx": 32,
-                "pady": [16, 8]
+                "pady": 16
             },
             "grid_columnconfigure": {
                 "0": {"weight": 1}
@@ -276,11 +286,14 @@ WIP
                 },
                 {
                     "type": "status_label",
+                    "kwargs": {
+                        "font": {"size": 16}
+                    },
                     "placement_mode": "grid",
                     "placement_kwargs": {
                         "column": 0,
                         "row": 1,
-                        "pady": [16, 8],
+                        "pady": [12, 0],
                         "sticky": "ew"
                     }
                 },
@@ -288,13 +301,14 @@ WIP
                     "type": "progress_bar",
                     "kwargs": {
                         "width": 456,
-                        "height": 16
+                        "height": 8,
+                        "mode": "indeterminate"
                     },
                     "placement_mode": "grid",
                     "placement_kwargs": {
                         "column": 0,
                         "row": 2,
-                        "pady": [8, 0],
+                        "pady": [12, 0],
                         "sticky": "ew"
                     },
                     "action": "cancel"
@@ -306,7 +320,7 @@ WIP
                     "placement_kwargs": {
                         "column": 0,
                         "row": 3,
-                        "pady": [8, 0]
+                        "pady": [12, 0]
                     },
                     "action": "cancel"
                 }
@@ -334,7 +348,7 @@ WIP
         "corner_radius": 4,
         "border_width": 0,
         "fg_color": ["#F20041", "#CC0037"],
-        "hover_color": ["#CC0037", "#F20031"],
+        "hover_color": ["#CC0037", "#F20041"],
         "border_color": ["#000", "#000"],
         "text_color": ["#1A1A1A", "#FFFFFF"],
         "text_color_disabled": ["#1A1A1A", "#FFFFFF"]
@@ -345,7 +359,7 @@ WIP
         "text_color": ["#1A1A1A", "#FFFFFF"]
     },
     "CTkProgressBar": {
-        "corner_radius": 0,
+        "corner_radius": 1000,
         "border_width": 0,
         "fg_color": ["#E6E6E6", "#353535"],
         "progress_color": ["#F20041", "#CC0037"],

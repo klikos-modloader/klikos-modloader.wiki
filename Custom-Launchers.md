@@ -125,7 +125,7 @@ A string value used to determine if your launcher is compatible with the current
 `fg_color`: (**Optional**) Window background color
 > - Default: Loaded from theme file
 > - Value must be a string or a list of 2 string values
-> - Value must be a valid hex color
+> - Value must be a valid hex color or one of `{accent_normal}`, `{accent_light_1}`, `{accent_light_2}`, `{accent_light_3}`, `{accent_dark_1}`, `{accent_dark_2}`, `{accent_dark_3}`
 ```json
 "fg_color": "#CC0037",
 "fg_color": ["#F3F3F3", "#202020"]
@@ -172,6 +172,12 @@ A string value used to determine if your launcher is compatible with the current
 <summary><strong>widgets</strong></summary>
 WIP
 </details>
+
+
+
+
+<h3 id="widget-types">Widget Types</h3>
+WIP
 
 
 

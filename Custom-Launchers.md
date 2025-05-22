@@ -177,7 +177,54 @@ WIP
 
 
 <h3 id="widget-types">Widget Types</h3>
+
+
+<details>
+<summary><strong>frame</strong></summary>
 WIP
+</details>
+
+
+<details>
+<summary><strong>button</strong></summary>
+WIP
+</details>
+
+
+<details>
+<summary><strong>progress_bar</strong></summary>
+WIP
+</details>
+
+
+<details>
+<summary><strong>label</strong></summary>
+WIP
+</details>
+
+
+<details>
+<summary><strong>status_label</strong></summary>
+WIP
+</details>
+
+
+<details>
+<summary><strong>channel_label</strong></summary>
+WIP
+</details>
+
+
+<details>
+<summary><strong>version_label</strong></summary>
+WIP
+</details>
+
+
+<details>
+<summary><strong>file_version_label</strong></summary>
+WIP
+</details>
 
 
 

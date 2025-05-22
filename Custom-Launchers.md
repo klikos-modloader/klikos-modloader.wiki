@@ -182,7 +182,9 @@ WIP
 
 <h2 id="example">Example</h2>
 
-**launcher.json**
+<details>
+<summary><strong>launcher.json</strong></summary>
+
 ```json
 {
     "version": "1.0.0",
@@ -330,9 +332,11 @@ WIP
 }
 ```
 
-<br>
+</details>
 
-**theme.json**
+<details>
+<summary><strong>theme.json</strong></summary>
+
 ```json
 {
     "CTk": {
@@ -372,3 +376,5 @@ WIP
     }
 }
 ```
+
+</details>

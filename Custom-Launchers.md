@@ -19,7 +19,7 @@ Custom launchers allow you to build your own launcher interface using whiteliste
 
 <h2 id="launcher">launcher.json</h2>
 
-**Basic Format**
+<h3 id="basic-format">Basic Format</h3>
 
 ```json
 {
@@ -105,7 +105,7 @@ A string value used to determine if your launcher is compatible with the current
 
 `appearance_mode`: (**Optional**) Window appearance mode
 > - Default: Loaded from user settings
-> - Value must be one of `light`, `dark`, `system`
+> - Value must be one of `"light"`, `"dark"`, `"system"`
 ```json
 "appearance_mode": "system",
 ```
@@ -125,7 +125,7 @@ A string value used to determine if your launcher is compatible with the current
 `fg_color`: (**Optional**) Window background color
 > - Default: Loaded from theme file
 > - Value must be a string or a list of 2 string values
-> - Value must be a valid hex color or one of `{accent_normal}`, `{accent_light_1}`, `{accent_light_2}`, `{accent_light_3}`, `{accent_dark_1}`, `{accent_dark_2}`, `{accent_dark_3}`
+> - Value must be a valid hex color or one of `"{accent_normal}"`, `"{accent_light_1}"`, `"{accent_light_2}"`, `"{accent_light_3}"`, `"{accent_dark_1}"`, `"{accent_dark_2}"`, `"{accent_dark_3}"`
 ```json
 "fg_color": "#CC0037",
 "fg_color": ["#F3F3F3", "#202020"]
@@ -170,7 +170,16 @@ A string value used to determine if your launcher is compatible with the current
 
 <details>
 <summary><strong>widgets</strong></summary>
-WIP
+
+(**Optional**) A list of widgets that should be placed in the launcher window
+> - Each widget must be a valid widget object
+> - See [Widget Types](#widget-types) for more information
+```json
+"widgets": [
+    {...},
+    {...}
+]
+```
 </details>
 
 
@@ -181,19 +190,186 @@ WIP
 
 <details>
 <summary><strong>frame</strong></summary>
-WIP
+
+Frames are containers for other widgets, similar to HTML `<div>` objects.
+```json
+{
+    "type": "frame",
+    "kwargs": {},
+    "widgets": [],
+    ...
+}
+```
+
+`type`: Widget type
+> - Value must be one of the available widget types
+```json
+"type": "frame"
+```
+
+<br>
+
+`kwargs`: (**Optional**) Widget configuration
+> - Default: Loaded from theme file or CustomTkinter default values
+> - See [Kwargs](#kwargs) for all whitelisted arguments
+```json
+"kwargs": {...}
+```
+
+<br>
+
+`placement_mode`: Widget placement mode
+> - Value must be one of `"grid"`, `"pack"`, `"place"`
+```json
+"placement_mode": "grid"
+```
+
+<br>
+
+`placement_kwargs`: (**Optional**) Placement mode configuration
+> - Default: not configured
+> - See [Placement Kwargs](#placement-kwargs) for all whitelisted arguments
+```json
+"placement_kwargs": {...}
+```
+
+<br>
+
+`grid_columnconfigure`: (**Optional**) Configure columns in the GRID geometry manager
+> - Default: not configured
+> - See [Basic Format](#basic-format) > window > grid_columnconfigure for more information
+
+<br>
+
+`grid_rowconfigure`: (**Optional**) Configure rows in the GRID geometry manager
+> - Default: not configured
+> - See [Basic Format](#basic-format) > window > grid_rowconfigure for more information
+
+<br>
+
+`widgets`: (**Optional**) A list of widgets that should be placed in the launcher window
+> - See [Basic Format](#basic-format) > widgets for more information
 </details>
 
 
 <details>
 <summary><strong>button</strong></summary>
-WIP
+
+Buttons can be clicked to perform specific actions
+```json
+{
+    "type": "button",
+    "kwargs": {},
+    "action": ""
+    ...
+}
+```
+
+`type`: Widget type
+> - Value must be one of the available widget types
+```json
+"type": "button"
+```
+
+<br>
+
+`kwargs`: (**Optional**) Widget configuration
+> - Default: Loaded from theme file or CustomTkinter default values
+> - See [Kwargs](#kwargs) for all whitelisted arguments
+```json
+"kwargs": {...}
+```
+
+<br>
+
+`localized_string`: (**Optional**) Display a localized string instead of hardcoded text
+> - This replaces the CTkButton with a custom LocalizedCTkButton
+> - Not recommended unless you know what you're doing
+```json
+"localized_string": "launcher.button.cancel"
+```
+
+<br>
+
+`localized_string_modification`: (**Optional**) Modify elements of the localized string
+> - `"{app.name}"` and `"{app.version}"` are included by default
+> - Value must be an object with the correct format: `{"old": "new"}`
+>  - If `"new"` is another localized string, it should be prefixed with `key;` (example: `"key;roblox.player"`)
+> - Not recommended unless you know what you're doing
+```json
+"localized_string_modifications": {"Cancel": "I'm so cool", "{roblox.player}": "key;roblox.player"}
+```
+
+<br>
+
+`action`: (**Optional**) What should happen when the user presses the button
+> - Right now, `"cancel"` is the only available action, which cancels the launcher process
+```json
+"action": "cancel"
+```
+
+<br>
+
+`placement_mode`: Widget placement mode
+> - Value must be one of `"grid"`, `"pack"`, `"place"`
+```json
+"placement_mode": "grid"
+```
+
+<br>
+
+`placement_kwargs`: (**Optional**) Placement mode configuration
+> - Default: not configured
+> - See [Placement Kwargs](#placement-kwargs) for all whitelisted arguments
+```json
+"placement_kwargs": {...}
+```
 </details>
 
 
 <details>
 <summary><strong>progress_bar</strong></summary>
-WIP
+
+Displays the current progress
+```json
+{
+    "type": "progress_bar",
+    "kwargs": {},
+    ...
+}
+```
+
+`type`: Widget type
+> - Value must be one of the available widget types
+```json
+"type": "progress_bar"
+```
+
+<br>
+
+`kwargs`: (**Optional**) Widget configuration
+> - Default: Loaded from theme file or CustomTkinter default values
+> - See [Kwargs](#kwargs) for all whitelisted arguments
+```json
+"kwargs": {...}
+```
+
+<br>
+
+`placement_mode`: Widget placement mode
+> - Value must be one of `"grid"`, `"pack"`, `"place"`
+```json
+"placement_mode": "grid"
+```
+
+<br>
+
+`placement_kwargs`: (**Optional**) Placement mode configuration
+> - Default: not configured
+> - See [Placement Kwargs](#placement-kwargs) for all whitelisted arguments
+```json
+"placement_kwargs": {...}
+```
 </details>
 
 
@@ -225,6 +401,16 @@ WIP
 <summary><strong>file_version_label</strong></summary>
 WIP
 </details>
+
+
+
+<h3 id="kwargs">Kwargs</h3>
+WIP
+
+
+
+<h3 id="placement-kwargs">Placement Kwargs</h3>
+WIP
 
 
 

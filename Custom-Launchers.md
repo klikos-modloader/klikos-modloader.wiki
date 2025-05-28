@@ -375,31 +375,241 @@ Displays the current progress
 
 <details>
 <summary><strong>label</strong></summary>
-WIP
+
+used to display text or an image
+```json
+{
+    "type": "label",
+    "kwargs": {},
+    ...
+}
+```
+
+`type`: Widget type
+> - Value must be one of the available widget types
+```json
+"type": "label"
+```
+
+<br>
+
+`kwargs`: (**Optional**) Widget configuration
+> - Default: Loaded from theme file or CustomTkinter default values
+> - See [Kwargs](#kwargs) for all whitelisted arguments
+```json
+"kwargs": {...}
+```
+
+<br>
+
+`localized_string`: (**Optional**) Display a localized string instead of hardcoded text
+> - See [Widget Types](#widget-types) > button > localized_string
+
+<br>
+
+`localized_string_modification`: (**Optional**) Modify elements of the localized string
+> - See [Widget Types](#widget-types) > button > localized_string_modification
+
+<br>
+
+`placement_mode`: Widget placement mode
+> - Value must be one of `"grid"`, `"pack"`, `"place"`
+```json
+"placement_mode": "grid"
+```
+
+<br>
+
+`placement_kwargs`: (**Optional**) Placement mode configuration
+> - Default: not configured
+> - See [Placement Kwargs](#placement-kwargs) for all whitelisted arguments
+```json
+"placement_kwargs": {...}
+```
 </details>
 
 
 <details>
 <summary><strong>status_label</strong></summary>
-WIP
+
+Localized label that displays the current status ("Updating Roblox...", "Deploying mods...", ...)
+```json
+{
+    "type": "status_label",
+    "kwargs": {},
+    ...
+}
+```
+
+`type`: Widget type
+> - Value must be one of the available widget types
+```json
+"type": "status_label"
+```
+
+<br>
+
+`kwargs`: (**Optional**) Widget configuration
+> - Default: Loaded from theme file or CustomTkinter default values
+> - See [Kwargs](#kwargs) for all whitelisted arguments
+```json
+"kwargs": {...}
+```
+
+<br>
+
+`placement_mode`: Widget placement mode
+> - Value must be one of `"grid"`, `"pack"`, `"place"`
+```json
+"placement_mode": "grid"
+```
+
+<br>
+
+`placement_kwargs`: (**Optional**) Placement mode configuration
+> - Default: not configured
+> - See [Placement Kwargs](#placement-kwargs) for all whitelisted arguments
+```json
+"placement_kwargs": {...}
+```
 </details>
 
 
 <details>
 <summary><strong>channel_label</strong></summary>
-WIP
+
+Localized label that displays the users deployment channel, only visible if the setting for it is turned on
+```json
+{
+    "type": "channel_label",
+    "kwargs": {},
+    ...
+}
+```
+
+`type`: Widget type
+> - Value must be one of the available widget types
+```json
+"type": "channel_label"
+```
+
+<br>
+
+`kwargs`: (**Optional**) Widget configuration
+> - Default: Loaded from theme file or CustomTkinter default values
+> - See [Kwargs](#kwargs) for all whitelisted arguments
+```json
+"kwargs": {...}
+```
+
+<br>
+
+`placement_mode`: Widget placement mode
+> - Value must be one of `"grid"`, `"pack"`, `"place"`
+```json
+"placement_mode": "grid"
+```
+
+<br>
+
+`placement_kwargs`: (**Optional**) Placement mode configuration
+> - Default: not configured
+> - See [Placement Kwargs](#placement-kwargs) for all whitelisted arguments
+```json
+"placement_kwargs": {...}
+```
 </details>
 
 
 <details>
 <summary><strong>version_label</strong></summary>
-WIP
+
+Localized label that displays the current version GUID, only visible if the setting for it is turned on
+```json
+{
+    "type": "version_label",
+    "kwargs": {},
+    ...
+}
+```
+
+`type`: Widget type
+> - Value must be one of the available widget types
+```json
+"type": "version_label"
+```
+
+<br>
+
+`kwargs`: (**Optional**) Widget configuration
+> - Default: Loaded from theme file or CustomTkinter default values
+> - See [Kwargs](#kwargs) for all whitelisted arguments
+```json
+"kwargs": {...}
+```
+
+<br>
+
+`placement_mode`: Widget placement mode
+> - Value must be one of `"grid"`, `"pack"`, `"place"`
+```json
+"placement_mode": "grid"
+```
+
+<br>
+
+`placement_kwargs`: (**Optional**) Placement mode configuration
+> - Default: not configured
+> - See [Placement Kwargs](#placement-kwargs) for all whitelisted arguments
+```json
+"placement_kwargs": {...}
+```
 </details>
 
 
 <details>
 <summary><strong>file_version_label</strong></summary>
-WIP
+
+Localized label that displays the current file version, only visible if the setting for it is turned on
+```json
+{
+    "type": "file_version_label",
+    "kwargs": {},
+    ...
+}
+```
+
+`type`: Widget type
+> - Value must be one of the available widget types
+```json
+"type": "file_version_label"
+```
+
+<br>
+
+`kwargs`: (**Optional**) Widget configuration
+> - Default: Loaded from theme file or CustomTkinter default values
+> - See [Kwargs](#kwargs) for all whitelisted arguments
+```json
+"kwargs": {...}
+```
+
+<br>
+
+`placement_mode`: Widget placement mode
+> - Value must be one of `"grid"`, `"pack"`, `"place"`
+```json
+"placement_mode": "grid"
+```
+
+<br>
+
+`placement_kwargs`: (**Optional**) Placement mode configuration
+> - Default: not configured
+> - See [Placement Kwargs](#placement-kwargs) for all whitelisted arguments
+```json
+"placement_kwargs": {...}
+```
 </details>
 
 

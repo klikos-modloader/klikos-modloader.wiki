@@ -22,9 +22,13 @@ Specify the mode for the mod generator:
 
 
 <details>
-<summary><strong>1x sizes only</strong></summary>
+<summary><strong>Icon sizes</strong></summary>
 
-Specify whether to only generate 1x sized icons. Use this to save on file space if you don't have a high-res monitor.
+Specify which icon sizes should be generated:
+- All sizes
+- 1x Only
+- 2x Only
+- 3x Only
 </details>
 
 

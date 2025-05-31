@@ -191,7 +191,7 @@ A string value used to determine if your launcher is compatible with the current
 <details>
 <summary><strong>frame</strong></summary>
 
-Frames are containers for other widgets, similar to HTML `<div>` objects.
+Frames are containers for other widgets, similar to HTML `<div>` objects
 ```json
 {
     "type": "frame",
@@ -615,12 +615,357 @@ Localized label that displays the current file version, only visible if the sett
 
 
 <h3 id="kwargs">Kwargs</h3>
-WIP
+
+
+<details>
+<summary><strong>frame</strong></summary>
+
+</details>
+
+
+<details>
+<summary><strong>button</strong></summary>
+
+</details>
+
+
+<details>
+<summary><strong>progress_bar</strong></summary>
+
+</details>
+
+
+<details>
+<summary><strong>label</strong></summary>
+
+This includes `status_label`, `channel_label`, `version_label` and `file_version_label`
+</details>
+
+
+<details>
+<summary><strong>font</strong></summary>
+
+</details>
+
+
+<details>
+<summary><strong>image</strong></summary>
+
+</details>
 
 
 
 <h3 id="placement-kwargs">Placement Kwargs</h3>
-WIP
+
+
+<details>
+<summary><strong>grid</strong></summary>
+
+Used in the GRID geometry manager
+> - More information can be found here: https://www.pythontutorial.net/tkinter/tkinter-grid/
+```json
+"placement_kwargs": {
+    "column": 0,
+    "row": 0,
+    "columnspan": 1,
+    "rowspan": 1,
+    "ipadx": 8,
+    "ipady": 8,
+    "padx": [8, 12],
+    "pady": [8, 12],
+    "sticky": "nsew"
+}
+```
+
+`column`: (**Optional**) Widget column
+> - Default: managed by tkinter
+> - Value must be a positive integer value
+```json
+"column": 0
+```
+
+<br>
+
+`row`: (**Optional**) Widget row
+> - Default: managed by tkinter
+> - Value must be a positive integer value
+```json
+"row": 0
+```
+
+<br>
+
+`columnspan`: (**Optional**) The number of columns that the widget will take up
+> - Default: 1
+> - Value must be a positive integer value
+```json
+"columnspan": 1
+```
+
+<br>
+
+`rowspan`: (**Optional**) The number of rows that the widget will take up
+> - Default: 1
+> - Value must be a positive integer value
+```json
+"rowspan": 1
+```
+
+<br>
+
+`ipadx`: (**Optional**) Internal horizontal widget padding
+> - Default: 0
+> - Value must be a positive integer value
+```json
+"ipadx": 0
+```
+
+<br>
+
+`ipady`: (**Optional**) Internal vertical widget padding
+> - Default: 0
+> - Value must be a positive integer value
+```json
+"ipady": 0
+```
+
+<br>
+
+`padx`: (**Optional**) External horizontal widget padding
+> - Default: 0
+> - Value must be a positive integer value or a list of 2 positive integer values
+```json
+"padx": [8, 12]
+```
+
+<br>
+
+`pady`: (**Optional**) External vertical widget padding
+> - Default: 0
+> - Value must be a positive integer value or a list of 2 positive integer values
+```json
+"pady": [8, 12]
+```
+
+<br>
+
+`sticky`: (**Optional**) Specify what should happen if the widget is smaller than its column/row
+> - Default: unconfigured
+> - Value must be a combination of `"n"`, `"s"`, `"e"`, `"w"`
+```json
+"sticky": "nsew"
+```
+</details>
+
+
+<details>
+<summary><strong>pack</strong></summary>
+
+Used in the PACK geometry manager
+> - More information can be found here: https://www.pythontutorial.net/tkinter/tkinter-pack/
+```json
+"placement_kwargs": {
+    "width": 200,
+    "height": 200,
+    "ipadx": 8,
+    "ipady": 8,
+    "padx": 0,
+    "pady": 0,
+    "side": "top",
+    "fill": "none",
+    "anchor": "center",
+    "expand": false
+}
+```
+
+`width`: (**Optional**) Widget width
+> - Default: managed by tkinter
+> - Value must be a positive integer value
+```json
+"width": 0
+```
+
+<br>
+
+`height`: (**Optional**) Widget height
+> - Default: managed by tkinter
+> - Value must be a positive integer value
+```json
+"height": 0
+```
+
+<br>
+
+`ipadx`: (**Optional**) Internal horizontal widget padding
+> - Default: 0
+> - Value must be a positive integer value
+```json
+"ipadx": 0
+```
+
+<br>
+
+`ipady`: (**Optional**) Internal vertical widget padding
+> - Default: 0
+> - Value must be a positive integer value
+```json
+"ipady": 0
+```
+
+<br>
+
+`padx`: (**Optional**) External horizontal widget padding
+> - Default: 0
+> - Value must be a positive integer value or a list of 2 positive integer values
+```json
+"padx": [8, 12]
+```
+
+<br>
+
+`pady`: (**Optional**) External vertical widget padding
+> - Default: 0
+> - Value must be a positive integer value or a list of 2 positive integer values
+```json
+"pady": [8, 12]
+```
+
+<br>
+
+`side`: (**Optional**) Specify the direction of your widget layout
+> - Default: top
+> - Value must be one of `"top"`, `"bottom"`, `"left"`, `"right"`
+```json
+"side": "top"
+```
+
+<br>
+
+`fill`: (**Optional**) Specify how the widget should expand if there is more space than needed
+> - Default: none
+> - Value must be one of `"none"`, `"x"`, `"y"`, `"both"`
+```json
+"fill": "none"
+```
+
+<br>
+
+`expand`: (**Optional**) Specify if the widget should expand if there is more space than needed
+> - Default: false
+> - Value must be a boolean value
+```json
+"expand": false
+```
+
+<br>
+
+`anchor`: (**Optional**) Specify the anchor point of the widget
+> - Default: unconfigured
+> - Value must be `"center"` or a combination of `"n"`, `"s"`, `"e"`, `"w"`
+```json
+"anchor": "center"
+```
+</details>
+
+
+<details>
+<summary><strong>place</strong></summary>
+
+Used in the PLACE geometry manager
+> - More information can be found here: https://www.pythontutorial.net/tkinter/tkinter-place/
+```json
+"placement_kwargs": {
+    "width": 200,
+    "relwidth": 0,
+    "height": 200,
+    "relheight": 0,
+    "x": 0,
+    "relx": 0,
+    "y": 0,
+    "rely": 0,
+    "anchor": "center"
+}
+```
+
+`width`: (**Optional**) Widget width
+> - Default: managed by tkinter
+> - Value must be a positive integer value
+```json
+"width": 0
+```
+
+<br>
+
+`relwidth`: (**Optional**) Widget relative width
+> - Default: managed by tkinter
+> - Value must be a float value between 0 and 1
+```json
+"relwidth": 0
+```
+
+<br>
+
+`height`: (**Optional**) Widget height
+> - Default: managed by tkinter
+> - Value must be a positive integer value
+```json
+"height": 0
+```
+
+<br>
+
+`relheight`: (**Optional**) Widget relative height
+> - Default: managed by tkinter
+> - Value must be a float value between 0 and 1
+```json
+"relheight": 0
+```
+
+<br>
+
+`x`: (**Optional**) Widget x position
+> - Default: managed by tkinter
+> - Value must be a positive integer value
+```json
+"x": 0
+```
+
+<br>
+
+`relx`: (**Optional**) Widget relative x position
+> - Default: managed by tkinter
+> - Value must be a float value between 0 and 1
+```json
+"relx": 0
+```
+
+<br>
+
+`y`: (**Optional**) Widget y position
+> - Default: managed by tkinter
+> - Value must be a positive integer value
+```json
+"y": 0
+```
+
+<br>
+
+`rely`: (**Optional**) Widget relative y position
+> - Default: managed by tkinter
+> - Value must be a float value between 0 and 1
+```json
+"rely": 0
+```
+
+<br>
+
+`anchor`: (**Optional**) Specify the anchor point of the widget
+> - Default: unconfigured
+> - Value must be `"center"` or a combination of `"n"`, `"s"`, `"e"`, `"w"`
+```json
+"anchor": "center"
+```
+</details>
 
 
 

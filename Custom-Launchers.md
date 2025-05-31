@@ -645,11 +645,113 @@ This includes `status_label`, `channel_label`, `version_label` and `file_version
 <details>
 <summary><strong>font</strong></summary>
 
+Configure your font
+```json
+"font": {
+    "family": "Roboto",
+    "size": 13,
+    "weight": "normal",
+    "slant": "roman",
+    "underline": false,
+    "overstrike": false
+}
+```
+
+`family`: (**Optional**) Font family
+> - Default: Loaded from theme or CustomTkinter default values
+> - Value must be a the name of your font (the font must be installed on your system)
+```json
+"family": "Roboto"
+```
+
+<br>
+
+`size`: (**Optional**) Font size
+> - Default: Loaded from theme or CustomTkinter default values
+> - Value must be a positive integer value
+```json
+"size": 13
+```
+
+<br>
+
+`weight`: (**Optional**) Font weight
+> - Default: Loaded from theme or CustomTkinter default values
+> - Value must be one of `"normal"`, `"bold"`
+```json
+"weight": "normal"
+```
+
+<br>
+
+`slant`: (**Optional**) Font slant
+> - Default: roman
+> - Value must be one of `"roman"`, `"italic"`
+```json
+"slant": "roman"
+```
+
+<br>
+
+`underline`: (**Optional**) Specify whether to font should be <u>underlined</u>
+> - Default: false
+> - Value must be a boolean value
+```json
+"underline": false
+```
+
+<br>
+
+`overstrike`: (**Optional**) Specify whether to font should be ~~strikethrough~~
+> - Default: false
+> - Value must be a boolean value
+```json
+"overstrike": false
+```
+
 </details>
 
 
 <details>
 <summary><strong>image</strong></summary>
+
+Configure your image. (if only one of "light" and "dark" is specified, the same image will be used for both appearance modes)
+```json
+"image": {
+    "light": "{RESOURCES}/image_light.png",
+    "dark": "{RESOURCES}/image_dark.png",
+    "size": [200, 300],
+}
+```
+
+`light`: (**Optional**) Light image path
+> - Default: none (uses dark image instead)
+> - Value must be a string value
+> - Filepaths starting with `{RESOURCES}` will point to the launcher's base directory:
+> - `{RESOURCES}/image.png` -> `%LOCALAPPDATA%/Kliko's modloader/Launchers/my_custom_launcher/image.png`
+```json
+"light": "{RESOURCES}/image.png"
+```
+
+<br>
+
+`dark`: (**Optional**) Dark image path
+> - Default: none (uses light image instead)
+> - Value must be a string value
+> - Filepaths starting with `{RESOURCES}` will point to the launcher's base directory:
+> - `{RESOURCES}/image.png` -> `%LOCALAPPDATA%/Kliko's modloader/Launchers/my_custom_launcher/image.png`
+```json
+"dark": "{RESOURCES}/image.png"
+```
+
+<br>
+
+`size`: (**Optional**) Image size
+> - Default: unconfigured (if no size is specified, the image won't be visible)
+> - Value must be an integer or a list of 2 integers
+```json
+"size": 256
+```
 
 </details>
 

@@ -620,6 +620,73 @@ Localized label that displays the current file version, only visible if the sett
 <details>
 <summary><strong>frame</strong></summary>
 
+```json
+"kwargs": {
+    "width": 0,
+    "height": 28,
+    "corner_radius": 4,
+    "border_width": 1,
+    "fg_color": "#F00",
+    "border_color": "#00F"
+}
+```
+
+`width`: (**Optional**) Frame width
+> - Default: CustomTkinter default values
+> - Value must be a positive integer value
+```json
+"width": 100
+```
+
+<br>
+
+`height`: (**Optional**) Frame height
+> - Default: CustomTkinter default values
+> - Value must be a positive integer value
+```json
+"height": 28
+```
+
+<br>
+
+`corner_radius`: (**Optional**) Frame corner radius
+> - Default: Loaded from theme file
+> - Value must be a positive integer value
+```json
+"corner_radius": 4
+```
+
+<br>
+
+`border_width`: (**Optional**) Frame border width
+> - Default: Loaded from theme file
+> - Value must be a positive integer value
+```json
+"border_width": 1
+```
+
+<br>
+
+`fg_color`: (**Optional**) Foreground color
+> - Default: Loaded from theme file
+> - Value must be a string or a list of 2 string values
+> - Value must be a valid hex color, `"transparent"` or one of `"{accent_normal}"`, `"{accent_light_1}"`, `"{accent_light_2}"`, `"{accent_light_3}"`, `"{accent_dark_1}"`, `"{accent_dark_2}"`, `"{accent_dark_3}"`
+```json
+"fg_color": "#CC0037",
+"fg_color": ["#F3F3F3", "#202020"]
+```
+
+<br>
+
+`border_color`: (**Optional**) Border color
+> - Default: Loaded from theme file
+> - Value must be a string or a list of 2 string values
+> - Value must be a valid hex color or one of `"{accent_normal}"`, `"{accent_light_1}"`, `"{accent_light_2}"`, `"{accent_light_3}"`, `"{accent_dark_1}"`, `"{accent_dark_2}"`, `"{accent_dark_3}"`
+```json
+"border_color": "#CC0037",
+"border_color": ["#F3F3F3", "#202020"]
+```
+
 </details>
 
 

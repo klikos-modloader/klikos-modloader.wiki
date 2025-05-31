@@ -970,7 +970,8 @@ Used in the PLACE geometry manager
 
 
 <h2 id="theme">theme.json</h2>
-WIP
+
+Theme files are similar to stylesheets, it allows you to set default values for different widgets. To get started, copy the CustomTkinter default theme and change the values: https://github.com/TomSchimansky/CustomTkinter/blob/master/customtkinter/assets/themes/dark-blue.json
 
 
 

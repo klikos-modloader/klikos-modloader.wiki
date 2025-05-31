@@ -632,6 +632,126 @@ Localized label that displays the current file version, only visible if the sett
 <details>
 <summary><strong>progress_bar</strong></summary>
 
+```json
+"kwargs": {
+    "width": 0,
+    "height": 28,
+    "border_width": 0,
+    "corner_radius": 0,
+    "mode": "indeterminate",
+    "orientation": "horizontal",
+    "fg_color": "transparent",
+    "progress_color": "#F00",
+    "border_color": "#0F0",
+    "indeterminate_speed": 1,
+}
+```
+
+`width`: (**Optional**) Progress bar width
+> - Default: CustomTkinter default values
+> - Value must be a positive integer value
+```json
+"width": 100
+```
+
+<br>
+
+`height`: (**Optional**) Progress bar height
+> - Default: CustomTkinter default values
+> - Value must be a positive integer value
+```json
+"height": 10
+```
+
+<br>
+
+`border_width`: (**Optional**) Progress bar border width
+> - Default: Loaded from theme file
+> - Value must be a positive integer value
+```json
+"border_width": 10
+```
+
+<br>
+
+`corner_radius`: (**Optional**) Progress bar corner radius
+> - Default: Loaded from theme file
+> - Value must be a positive integer value
+```json
+"corner_radius": 10
+```
+
+<br>
+
+`mode`: (**Optional**) Progress bar mode
+> - Default: determinate
+> - Value must be one of `"determinate"`, `"indeterminate"`
+```json
+"mode": "determinate"
+```
+
+<br>
+
+`orientation`: (**Optional**) Progress bar orientation
+> - Default: horizontal
+> - Value must be one of `"horizontal"`, `"vertical"`
+```json
+"orientation": "horizontal"
+```
+
+<br>
+
+`fg_color`: (**Optional**) Foreground color
+> - Default: Loaded from theme file
+> - Value must be a string or a list of 2 string values
+> - Value must be a valid hex color or one of `"{accent_normal}"`, `"{accent_light_1}"`, `"{accent_light_2}"`, `"{accent_light_3}"`, `"{accent_dark_1}"`, `"{accent_dark_2}"`, `"{accent_dark_3}"`
+```json
+"fg_color": "#CC0037",
+"fg_color": ["#F3F3F3", "#202020"]
+```
+
+<br>
+
+`progress_color`: (**Optional**) Progress color
+> - Default: Loaded from theme file
+> - Value must be a string or a list of 2 string values
+> - Value must be a valid hex color or one of `"{accent_normal}"`, `"{accent_light_1}"`, `"{accent_light_2}"`, `"{accent_light_3}"`, `"{accent_dark_1}"`, `"{accent_dark_2}"`, `"{accent_dark_3}"`
+```json
+"progress_color": "#CC0037",
+"progress_color": ["#F3F3F3", "#202020"]
+```
+
+<br>
+
+`border_color`: (**Optional**) Slider border color
+> - Default: Loaded from theme file
+> - Value must be a string or a list of 2 string values
+> - Value must be a valid hex color or one of `"{accent_normal}"`, `"{accent_light_1}"`, `"{accent_light_2}"`, `"{accent_light_3}"`, `"{accent_dark_1}"`, `"{accent_dark_2}"`, `"{accent_dark_3}"`
+```json
+"border_color": "#CC0037",
+"border_color": ["#F3F3F3", "#202020"]
+```
+
+<br>
+
+`fg_color`: (**Optional**) Progress bar background color
+> - Default: Loaded from theme file
+> - Value must be a string or a list of 2 string values
+> - Value must be a valid hex color or one of `"{accent_normal}"`, `"{accent_light_1}"`, `"{accent_light_2}"`, `"{accent_light_3}"`, `"{accent_dark_1}"`, `"{accent_dark_2}"`, `"{accent_dark_3}"`
+```json
+"fg_color": "#CC0037",
+"fg_color": ["#F3F3F3", "#202020"]
+```
+
+<br>
+
+`indeterminate_speed`: (**Optional**) Progress bar speed (in indeterminate mode)
+> - Default: 1
+> - Value must be a float value between 0 and 1
+```json
+"indeterminate_speed": 1
+```
+
 </details>
 
 

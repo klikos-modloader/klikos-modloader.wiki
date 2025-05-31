@@ -639,6 +639,158 @@ Localized label that displays the current file version, only visible if the sett
 <summary><strong>label</strong></summary>
 
 This includes `status_label`, `channel_label`, `version_label` and `file_version_label`
+```json
+"kwargs": {
+    "width": 0,
+    "height": 28,
+    "corner_radius": 0,
+    "padx": 0,
+    "pady": 0,
+    "wraplength": 0,
+    "text": "My Label",
+    "compound": "left",
+    "anchor": "center",
+    "justify": "left",
+    "fg_color": "transparent",
+    "text_color": "#F00",
+    "font": {...},
+    "image": {...},
+}
+```
+
+`width`: (**Optional**) Label width
+> - Default: CustomTkinter default values
+> - Value must be a positive integer value
+```json
+"width": 0
+```
+
+<br>
+
+`height`: (**Optional**) Label height
+> - Default: CustomTkinter default values
+> - Value must be a positive integer value
+```json
+"height": 0
+```
+
+<br>
+
+`corner_radius`: (**Optional**) Label corner radius
+> - Default: Loaded from theme file or CustomTkinter default values
+> - Value must be a positive integer value
+```json
+"corner_radius": 0
+```
+
+<br>
+
+`padx`: (**Optional**) Label additional padding
+> - Default: 0
+> - Value must be a positive integer value
+```json
+"padx": 0
+```
+
+<br>
+
+`pady`: (**Optional**) Label additional padding
+> - Default: 0
+> - Value must be a positive integer value
+```json
+"pady": 0
+```
+
+<br>
+
+`wraplength`: (**Optional**) Label text wraplength
+> - Default: 0 (doesn't wrap)
+> - Value must be a positive integer value
+```json
+"wraplength": 0
+```
+
+<br>
+
+`text`: (**Optional**) Label text
+> - Default: 0 (doesn't wrap)
+> - If the label is one of `status_label`, `channel_label`, `version_label` or `file_version_label`, this value is ignored
+```json
+"text": 0
+```
+
+<br>
+
+`compound`: (**Optional**) Image position relative to text
+> - Default: center
+> - Value must be one of `"left"`, `"right"`, `"center"`, `"top"`, `"bottom"`
+```json
+"compound": "center"
+```
+
+<br>
+
+`anchor`: (**Optional**) Text anchor point within the label
+> - Default: unconfigured
+> - Value must be `"center"` or a combination of `"n"`, `"s"`, `"e"`, `"w"`
+```json
+"anchor": "center"
+```
+
+<br>
+
+`justify`: (**Optional**) Text alignment
+> - Default: center
+> - Value must be one of `"left"`, `"right"`, `"center"`
+```json
+"justify": "center"
+```
+
+<br>
+
+`fg_color`: (**Optional**) Widget background color
+> - Default: Loaded from theme file or transparent
+> - Value must be a string or a list of 2 string values
+> - Value must be a valid hex color, `"transparent"`, or one of `"{accent_normal}"`, `"{accent_light_1}"`, `"{accent_light_2}"`, `"{accent_light_3}"`, `"{accent_dark_1}"`, `"{accent_dark_2}"`, `"{accent_dark_3}"`
+```json
+"fg_color": "#CC0037",
+"fg_color": ["#F3F3F3", "#202020"]
+```
+
+<br>
+
+`text_color`: (**Optional**) Text color
+> - Default: Loaded from theme file
+> - Value must be a string or a list of 2 string values
+> - Value must be a valid hex color or one of `"{accent_normal}"`, `"{accent_light_1}"`, `"{accent_light_2}"`, `"{accent_light_3}"`, `"{accent_dark_1}"`, `"{accent_dark_2}"`, `"{accent_dark_3}"`
+```json
+"text_color": "#CC0037",
+"text_color": ["#F3F3F3", "#202020"]
+```
+
+<br>
+
+`font`: (**Optional**) Text font
+> - Default: CustomTkinter default values
+> - Value must be a valid font object (See [Kwargs](#kwargs) > font)
+```json
+"font": {
+    "family": "Roboto",
+    "size": 12
+}
+```
+
+<br>
+
+`image`: (**Optional**) Display an image next to your text
+> - Default: no image
+> - Value must be a valid image object (See [Kwargs](#kwargs) > image)
+```json
+"image": {
+    "light": "{RESOURCES}/image.png",
+    "size": 64
+}
+```
 </details>
 
 

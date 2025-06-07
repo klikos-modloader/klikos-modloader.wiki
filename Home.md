@@ -3,8 +3,6 @@
 ## Documentation
 - [Adding Mods](https://github.com/klikos-modloader/klikos-modloader/wiki/Adding-Mods)
 - [Adding FastFlags](https://github.com/klikos-modloader/klikos-modloader/wiki/Adding-FastFlags)
-
-## WIP
 - [Custom Launchers](https://github.com/klikos-modloader/klikos-modloader/wiki/Custom-Launchers)
 - [Mod Generator](https://github.com/klikos-modloader/klikos-modloader/wiki/Mod-Generator)
 

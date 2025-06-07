@@ -1,8 +1,3 @@
-> [!IMPORTANT]
-> This wiki page is for the next iteration of my mod generator,
-> which is not yet available in Kliko's modloader.
-> the only reason you can see this page is because I don't know how to make it private
-
 With our built-in mod generator, you will be able to create high quality mods within seconds.
 
 

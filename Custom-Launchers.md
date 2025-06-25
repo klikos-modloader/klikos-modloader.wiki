@@ -1016,6 +1016,7 @@ This includes `status_label`, `channel_label`, `version_label` and `file_version
     "text_color": "#F00",
     "font": {...},
     "image": {...},
+    "gif": {...},
 }
 ```
 
@@ -1153,6 +1154,19 @@ This includes `status_label`, `channel_label`, `version_label` and `file_version
     "size": 64
 }
 ```
+
+<br>
+
+`gif`: (**Optional**) Display a gif next to your text
+> - Default: no gif
+> - Value must be a valid gif object (See [Kwargs](#kwargs) > gif)
+> - This option is unavailable for `status_label`, `channel_label`, `version_label`, `file_version_label` and other localized labels
+```json
+"gif": {
+    "path": "{RESOURCES}/my_awesome_gif.gif",
+    "size": 128
+}
+```
 </details>
 
 
@@ -1265,6 +1279,36 @@ Configure your image. (if only one of "light" and "dark" is specified, the same 
 > - Value must be an integer or a list of 2 integers
 ```json
 "size": 256
+```
+
+</details>
+
+
+<details>
+<summary><strong>gif</strong></summary>
+
+Display a gif instead of an image. Added in custom launcher version 1.0.1
+```json
+"image": {
+    "path": "{RESOURCES}/my_awesome_gif.gif",
+    "size": 128,
+}
+```
+
+`path`: Gif path
+> - Value must be a string value
+> - Filepaths starting with `{RESOURCES}` will point to the launcher's base directory:
+> - `{RESOURCES}/image.png` -> `%LOCALAPPDATA%/Kliko's modloader/Launchers/my_custom_launcher/image.png`
+```json
+"path": "{RESOURCES}/my_awesome_gif.gif"
+```
+
+<br>
+
+`size`: Gif size
+> - Value must be an integer or a list of 2 integers
+```json
+"size": 128
 ```
 
 </details>

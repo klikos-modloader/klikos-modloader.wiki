@@ -1164,7 +1164,8 @@ This includes `status_label`, `channel_label`, `version_label` and `file_version
 ```json
 "gif": {
     "path": "{RESOURCES}/my_awesome_gif.gif",
-    "size": 128
+    "size": 128,
+    "loop": 1
 }
 ```
 </details>
@@ -1289,9 +1290,10 @@ Configure your image. (if only one of "light" and "dark" is specified, the same 
 
 Display a gif instead of an image. Added in custom launcher version 1.0.1
 ```json
-"image": {
+"gif": {
     "path": "{RESOURCES}/my_awesome_gif.gif",
     "size": 128,
+    "loop": 1
 }
 ```
 
@@ -1309,6 +1311,16 @@ Display a gif instead of an image. Added in custom launcher version 1.0.1
 > - Value must be an integer or a list of 2 integers
 ```json
 "size": 128
+```
+
+<br>
+
+`loop`: (**Optional**) Gif looping
+> - Default: Attempt to read from gif file metadata, otherwise 0
+> - Value must be 0 or a positive integer
+> - 0 means the gif loops infinitely
+```json
+"loop": 0
 ```
 
 </details>
